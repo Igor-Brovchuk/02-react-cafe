@@ -7,7 +7,7 @@ import VoteStats from '../VoteStats/VoteStats'
 import Notification from '../Notification/Notification'
 
 function App() {
-  const [votes, setVotes] = useState({
+  const [votes, setVotes] = useState<Votes>({
     good: 0,
     neutral: 0,
     bad: 0,

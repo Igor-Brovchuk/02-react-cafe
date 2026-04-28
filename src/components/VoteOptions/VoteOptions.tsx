@@ -19,11 +19,7 @@ function VoteOptions({ onVote, onReset, canReset }: VoteOptionsProps) {
       <button className={css.button} onClick={() => onVote('bad')}>
         Bad
       </button>
-      <button
-        className={`${css.button} ${css.reset}`}
-        onClick={onReset}
-        disabled={!canReset}
-      >
+      <button className={`${css.button} ${css.reset}`} onClick={onReset}>
         Reset
       </button>
     </div>
